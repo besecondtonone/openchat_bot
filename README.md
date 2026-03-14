@@ -1,0 +1,2 @@
+# openchat_bot
+openclaw大模型大脑替代方案，直接把通过api接口方案优化成页面交互式方案
